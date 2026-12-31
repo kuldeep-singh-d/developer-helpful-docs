@@ -268,6 +268,7 @@ Regularly ask:
 
 ## Related guides
 
+- [Vibe Coding in Mobile Application Development](../ai-assisted-development/vibe-coding-react-native-mvp.md) shows how to test a lost checkout response by counting saved orders.
 - [Device and OS Fragmentation Testing](device-and-os-fragmentation-testing.md)
 - [App Store Submission and Release Management](app-store-submission-and-release-management.md)
 - [App Performance and Memory Debugging](app-performance-and-memory-debugging.md)

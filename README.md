@@ -8,6 +8,37 @@ The goal of this repository is to keep commonly used developer commands and trou
 
 ## 📚 Documentation
 
+### AI-assisted development
+
+- D01 · [Vibe Coding in Mobile Application Development](ai-assisted-development/vibe-coding-react-native-mvp.md) follows a React Native checkout from a quantity-picker prototype to a lost order receipt, with a runnable retry experiment.
+- D02 · [Give a coding agent enough context to change a live React Native screen](ai-assisted-development/coding-agent-existing-react-native-app.md)
+- D03 · [Why does a tap take two seconds? Debug the gap before changing the button](ai-assisted-development/ai-debugging-slow-android-taps.md)
+- D04 · [Can AI-written tests catch a second order after a timeout?](ai-assisted-development/ai-tests-offline-duplicate-orders.md)
+- D05 · [What a coding agent should carry across a React Native upgrade](ai-assisted-development/ai-assisted-react-native-upgrades.md)
+
+### AI product decisions
+
+- B01 · [Does this order form need AI?](ai-product-decisions/does-this-feature-need-ai.md)
+- B02 · [Would You Launch or Fund a Vibe-Coded MVP?](ai-product-decisions/vibe-coded-mvp-due-diligence.md) applies a founder’s due diligence scorecard to the same checkout and tests what can go wrong at the packing desk.
+- B03 · [What does one correct AI outcome actually cost?](ai-product-decisions/cost-per-correct-ai-outcome.md)
+- B04 · [Why did the AI checkout convert subscribers who never came back?](ai-product-decisions/ai-app-conversion-and-renewal.md)
+- B05 · [Is AI helping your engineering team ship faster?](ai-product-decisions/measure-ai-engineering-productivity.md)
+- B06 · [If a rival bought the same model tomorrow, why would customers stay?](ai-product-decisions/ai-defensibility-model-swap.md)
+- B07 · [Buy an AI API, run it on the phone, or host it yourself?](ai-product-decisions/build-buy-host-mobile-ai.md)
+- B08 · [How much autonomy should a scheduling agent have?](ai-product-decisions/agent-autonomy-human-review.md)
+- B09 · [Would this voice-order app pass an enterprise review and a store review?](ai-product-decisions/mobile-ai-enterprise-and-store-readiness.md)
+- B10 · [When does a paid AI pilot become a repeatable product?](ai-product-decisions/paid-ai-pilot-to-product.md)
+
+### Mobile AI
+
+- D06 · [Turn Hindi-English voice notes into editable orders](mobile-ai/hinglish-voice-to-order.md)
+- D07 · [Can a phone turn an invoice photo into a reliable expense draft?](mobile-ai/invoice-ocr-with-verified-totals.md)
+- D08 · [Route a mobile AI request when the local model might be unavailable](mobile-ai/on-device-cloud-ai-routing.md)
+- D09 · [Build a mobile assistant that opens the right equipment manual](mobile-ai/mobile-rag-equipment-manuals.md)
+- D10 · [Turn an AI booking suggestion into one approved appointment](mobile-ai/mobile-agent-action-approval.md)
+- D11 · [The prompt update that wins on average and still fails release](mobile-ai/mobile-ai-regression-tests.md)
+- D12 · [How to stop a mobile AI retry loop before the next app release](mobile-ai/mobile-ai-cost-outage-controls.md)
+
 ### Android
 
 Useful Android development, ADB, emulator, and troubleshooting references.
@@ -99,6 +130,34 @@ developer-helpful-docs/
 │
 ├── .github/
 │   └── pull_request_template.md
+│
+├── ai-assisted-development/
+│   ├── ai-assisted-react-native-upgrades.md
+│   ├── ai-debugging-slow-android-taps.md
+│   ├── ai-tests-offline-duplicate-orders.md
+│   ├── coding-agent-existing-react-native-app.md
+│   └── vibe-coding-react-native-mvp.md
+│
+├── ai-product-decisions/
+│   ├── agent-autonomy-human-review.md
+│   ├── ai-app-conversion-and-renewal.md
+│   ├── ai-defensibility-model-swap.md
+│   ├── build-buy-host-mobile-ai.md
+│   ├── cost-per-correct-ai-outcome.md
+│   ├── does-this-feature-need-ai.md
+│   ├── measure-ai-engineering-productivity.md
+│   ├── mobile-ai-enterprise-and-store-readiness.md
+│   ├── paid-ai-pilot-to-product.md
+│   └── vibe-coded-mvp-due-diligence.md
+│
+├── mobile-ai/
+│   ├── hinglish-voice-to-order.md
+│   ├── invoice-ocr-with-verified-totals.md
+│   ├── mobile-agent-action-approval.md
+│   ├── mobile-ai-cost-outage-controls.md
+│   ├── mobile-ai-regression-tests.md
+│   ├── mobile-rag-equipment-manuals.md
+│   └── on-device-cloud-ai-routing.md
 │
 ├── android/
 │   ├── android-emulator-cleanup-commands.md
